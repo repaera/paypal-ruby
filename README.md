@@ -4,12 +4,10 @@ A secure PayPal invoice integration for Ruby applications using hosted invoice p
 
 ## Features
 
-- **Secure Invoice Management**: Create, send, cancel, and manage PayPal invoices
-- **Hosted Payment Pages**: Use PayPal's secure hosted invoice pages (no JavaScript required)
+- **Invoice Management**: Create, send, cancel, and manage PayPal invoices(use PayPal's secure hosted invoice pages(no JavaScript required))
 - **Webhook Integration**: Built-in Rack middleware for handling PayPal webhook events
 - **OAuth 2.0 Authentication**: Secure client credentials flow with automatic token refresh
 - **Comprehensive Error Handling**: Detailed error classes with response information
-- **Test-Friendly**: Extensive test coverage with WebMock integration
 
 ## Installation
 
